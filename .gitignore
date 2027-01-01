@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+examples/fixtures/
+synthetic_fixtures/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+report*.json
